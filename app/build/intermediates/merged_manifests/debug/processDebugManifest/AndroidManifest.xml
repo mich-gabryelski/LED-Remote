@@ -19,6 +19,7 @@
         android:extractNativeLibs="true"
         android:icon="@drawable/ic_launcher"
         android:label="Pilot LED"
+        android:testOnly="true"
         android:theme="@android:style/Theme.Material.NoActionBar" >
         <activity
             android:name="pl.pilotled.MainActivity"
