@@ -89,6 +89,21 @@ class MainActivity : Activity() {
             it.performHapticFeedback(HapticFeedbackConstants.KEYBOARD_TAP)
             send(key.code)
         }
+        // Jaśniej i ciemniej: przytrzymanie powtarza sygnał aż do puszczenia przycisku
+        if (key.code == 0xF700FF || key.code == 0xF7807F) {
+            val repeat = object : Runnable {
+                override fun run() {
+                    if (!isPressed) return
+                    send(key.code)
+                    postDelayed(this, 200)
+                }
+            }
+            setOnLongClickListener {
+                removeCallbacks(repeat)
+                repeat.run()
+                true
+            }
+        }
     }
 
     private fun send(code: Int) {
