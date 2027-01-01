@@ -17,6 +17,7 @@
     <application
         android:debuggable="true"
         android:extractNativeLibs="true"
+        android:icon="@drawable/ic_launcher"
         android:label="Pilot LED"
         android:theme="@android:style/Theme.Material.NoActionBar" >
         <activity

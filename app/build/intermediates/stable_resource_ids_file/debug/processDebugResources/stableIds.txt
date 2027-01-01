@@ -1,0 +1,3 @@
+pl.pilotled:drawable/ic_launcher = 0x7f010002
+pl.pilotled:drawable/ic_foreground = 0x7f010001
+pl.pilotled:drawable/ic_background = 0x7f010000

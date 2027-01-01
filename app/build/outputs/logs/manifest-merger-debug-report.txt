@@ -28,9 +28,11 @@ INJECTED from X:\Projekty\PilotLED\app\src\main\AndroidManifest.xml:4:5-11:19
 	android:extractNativeLibs
 		INJECTED from X:\Projekty\PilotLED\app\src\main\AndroidManifest.xml
 	android:label
-		ADDED from X:\Projekty\PilotLED\app\src\main\AndroidManifest.xml:4:18-43
+		ADDED from X:\Projekty\PilotLED\app\src\main\AndroidManifest.xml:4:55-80
+	android:icon
+		ADDED from X:\Projekty\PilotLED\app\src\main\AndroidManifest.xml:4:18-54
 	android:theme
-		ADDED from X:\Projekty\PilotLED\app\src\main\AndroidManifest.xml:4:44-101
+		ADDED from X:\Projekty\PilotLED\app\src\main\AndroidManifest.xml:4:81-138
 activity#pl.pilotled.MainActivity
 ADDED from X:\Projekty\PilotLED\app\src\main\AndroidManifest.xml:5:9-10:20
 	android:screenOrientation
