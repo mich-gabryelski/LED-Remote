@@ -1,4 +1,4 @@
-# Pilot LED
+# LED Remote
 
 A simple Android app that works as an infrared remote for RGB LED strips.
 
