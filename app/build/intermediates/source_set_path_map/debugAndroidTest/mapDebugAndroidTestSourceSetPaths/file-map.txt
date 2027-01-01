@@ -1,0 +1,5 @@
+pl.pilotled.test.app-androidTest-0 X:\Projekty\PilotLED\app\build\generated\res\resValues\androidTest\debug
+pl.pilotled.test.app-updated_navigation_xml-1 X:\Projekty\PilotLED\app\build\generated\updated_navigation_xml\debugAndroidTest
+pl.pilotled.test.app-mergeDebugAndroidTestResources-2 X:\Projekty\PilotLED\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+pl.pilotled.test.app-mergeDebugAndroidTestResources-3 X:\Projekty\PilotLED\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+pl.pilotled.test.app-debugAndroidTest-4 X:\Projekty\PilotLED\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
